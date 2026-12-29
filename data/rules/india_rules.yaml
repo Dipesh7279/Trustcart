@@ -1,0 +1,42 @@
+# Mandatory-field checklists. Edit freely; engine loads this at runtime.
+# severity: low|medium|high. source = regulation the rule is derived from
+# (advisory mapping, not legal advice).
+version: 1
+common:
+  - {id: CPR-001, field: seller, severity: medium, source: "Consumer Protection (E-Commerce) Rules 2020, r.5", question: "Who is the legal seller, and what is their registered address and contact?"}
+  - {id: CPR-002, field: return_policy, severity: medium, source: "Consumer Protection (E-Commerce) Rules 2020, r.4", question: "What is the return/refund policy and window?"}
+  - {id: CPR-003, field: country_of_origin, severity: medium, source: "Consumer Protection (E-Commerce) Rules 2020, r.5(1)(b)", question: "What is the country of origin?"}
+  - {id: LM-001, field: mrp, severity: high, source: "Legal Metrology (Packaged Commodities) Rules 2011, r.6", question: "What is the printed MRP (inclusive of all taxes)?"}
+categories:
+  food:
+    - {id: FSSAI-001, field: ingredients, severity: high, source: "FSSAI Labelling & Display Regs 2020", question: "Can you share the full ingredient list in descending order of weight?"}
+    - {id: FSSAI-002, field: expiry_or_shelf_life, severity: high, source: "FSSAI Labelling & Display Regs 2020", question: "What are the manufacture/best-before or expiry dates?"}
+    - {id: FSSAI-003, field: certifications, severity: high, source: "FSSAI Licensing Regs 2011", question: "What is the FSSAI licence number?", match: "fssai"}
+    - {id: LM-002, field: "specs.net_quantity", severity: medium, source: "Legal Metrology (Packaged Commodities) Rules 2011", question: "What is the net quantity?"}
+  cosmetics:
+    - {id: CDSCO-001, field: ingredients, severity: high, source: "Cosmetics Rules 2020 (CDSCO)", question: "Can you share the full ingredient list (INCI)?"}
+    - {id: CDSCO-002, field: expiry_or_shelf_life, severity: medium, source: "Cosmetics Rules 2020", question: "What is the expiry / period after opening?"}
+    - {id: LM-002, field: "specs.net_quantity", severity: medium, source: "Legal Metrology (Packaged Commodities) Rules 2011", question: "What is the net quantity?"}
+  electronics:
+    - {id: BIS-001, field: certifications, severity: high, source: "BIS CRS (Compulsory Registration Scheme)", question: "What is the BIS/CRS registration number?", match: "bis"}
+    - {id: ELEC-001, field: warranty, severity: medium, source: "Consumer Protection Act 2019", question: "What does the warranty cover and for how long?"}
+    - {id: ELEC-002, field: "specs.battery", severity: low, source: "Category checklist", question: "What is the battery capacity?"}
+  healthcare:
+    - {id: HC-001, field: ingredients, severity: high, source: "Drugs & Cosmetics Act 1940 labelling", question: "What are the active ingredients and strengths?"}
+    - {id: HC-002, field: expiry_or_shelf_life, severity: high, source: "Drugs & Cosmetics Rules 1945", question: "What are the batch number and expiry date?"}
+    - {id: HC-003, field: certifications, severity: medium, source: "CDSCO licensing", question: "What licence/registration covers this product?", match: "cdsco|licen"}
+  household:
+    - {id: HH-001, field: warranty, severity: low, source: "Category checklist", question: "Is there a warranty or guarantee?"}
+    - {id: HH-002, field: certifications, severity: medium, source: "BIS standards for household appliances", question: "Does it carry a BIS/ISI mark?", match: "bis|isi"}
+# Claim lexicon for the keyword BASELINE classifier (ML model replaces it later).
+claims:
+  - {pattern: "100% (organic|natural|pure|safe)", label: exaggerated, rule: CLM-001, question: "Which certification supports the '100%' claim?"}
+  - {pattern: "clinically (proven|tested)", label: unsubstantiated, rule: CLM-002, question: "Can you share the clinical study (sponsor, sample size, date)?"}
+  - {pattern: "(no\\.? ?1|number one|best[- ]selling|world'?s best)", label: unsubstantiated, rule: CLM-003, question: "What data and time period support the ranking?"}
+  - {pattern: "(cures?|treats?|heals?) ", label: exaggerated, rule: CLM-004, question: "Is there regulatory approval for this therapeutic claim?"}
+  - {pattern: "(chemical[- ]free|toxin[- ]free)", label: exaggerated, rule: CLM-005, question: "What does 'chemical-free' mean here? All matter is chemical."}
+  - {pattern: "(fssai|bis|iso \\d+) (certified|approved)", label: verifiable, rule: CLM-006, question: "Please share the certificate/licence number."}
+pricing:
+  max_plausible_discount_pct: 70
+  mrp_vs_history_ratio: 1.3     # MRP above 1.3x the highest observed price is suspicious
+  discount_tolerance_pct: 2

@@ -1,0 +1,2734 @@
+[
+ {
+  "id": 1,
+  "name": "Masala Oats",
+  "category": "food",
+  "tier": "mixed",
+  "listings": [
+   {
+    "category": "food",
+    "brand": "Brand2",
+    "model": "Masala Oats",
+    "title": "Masala Oats",
+    "claims": [
+     "No. 1 in India",
+     "Made in India"
+    ],
+    "country_of_origin": null,
+    "certifications": [
+     "FSSAI 22633036"
+    ],
+    "ingredients": [
+     "whole grain",
+     "salt",
+     "spices"
+    ],
+    "expiry_or_shelf_life": "9 months",
+    "warranty": null,
+    "source": "marketplace-1",
+    "specs": {
+     "net_quantity": 250
+    },
+    "mrp": 339,
+    "price": 181,
+    "seller": "Seller A Pvt Ltd",
+    "return_policy": "7 days",
+    "price_history": [
+     179,
+     186,
+     184,
+     183,
+     188,
+     171
+    ]
+   },
+   {
+    "category": "food",
+    "brand": "Brand2",
+    "model": "Masala Oats",
+    "title": "Masala Oats",
+    "claims": [
+     "No. 1 in India",
+     "Made in India"
+    ],
+    "country_of_origin": null,
+    "certifications": [
+     "FSSAI 22633036"
+    ],
+    "ingredients": [
+     "whole grain",
+     "salt",
+     "spices"
+    ],
+    "expiry_or_shelf_life": "9 months",
+    "warranty": null,
+    "source": "marketplace-2",
+    "specs": {
+     "net_quantity": 250
+    },
+    "mrp": 339,
+    "price": 181,
+    "seller": "Retail B LLP",
+    "return_policy": "7 days",
+    "price_history": []
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "name": "Peanut Butter",
+  "category": "food",
+  "tier": "mixed",
+  "listings": [
+   {
+    "category": "food",
+    "brand": "Brand3",
+    "model": "Peanut Butter",
+    "title": "Peanut Butter",
+    "claims": [
+     "100% natural"
+    ],
+    "country_of_origin": null,
+    "certifications": [
+     "FSSAI 64596917"
+    ],
+    "ingredients": [
+     "whole grain",
+     "salt",
+     "spices"
+    ],
+    "expiry_or_shelf_life": null,
+    "warranty": null,
+    "source": "marketplace-1",
+    "specs": {
+     "net_quantity": 500
+    },
+    "mrp": 499,
+    "price": 339,
+    "seller": "Seller A Pvt Ltd",
+    "return_policy": null,
+    "price_history": [
+     323,
+     330,
+     321,
+     319,
+     346,
+     327
+    ]
+   },
+   {
+    "category": "food",
+    "brand": "Brand3",
+    "model": "Peanut Butter",
+    "title": "Peanut Butter",
+    "claims": [
+     "100% natural"
+    ],
+    "country_of_origin": null,
+    "certifications": [
+     "FSSAI 64596917"
+    ],
+    "ingredients": [
+     "whole grain",
+     "salt",
+     "spices"
+    ],
+    "expiry_or_shelf_life": null,
+    "warranty": null,
+    "source": "marketplace-2",
+    "specs": {
+     "net_quantity": 500
+    },
+    "mrp": 499,
+    "price": 357,
+    "seller": null,
+    "return_policy": "7 days",
+    "price_history": []
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "name": "Green Tea",
+  "category": "food",
+  "tier": "mixed",
+  "listings": [
+   {
+    "category": "food",
+    "brand": "Brand4",
+    "model": "Green Tea",
+    "title": "Green Tea",
+    "claims": [
+     "Best-selling",
+     "Lab tested"
+    ],
+    "country_of_origin": null,
+    "certifications": [],
+    "ingredients": [
+     "whole grain",
+     "salt",
+     "spices"
+    ],
+    "expiry_or_shelf_life": null,
+    "warranty": null,
+    "source": "marketplace-1",
+    "specs": {
+     "net_quantity": 200
+    },
+    "mrp": 499,
+    "price": 271,
+    "seller": "Seller A Pvt Ltd",
+    "return_policy": "7 days",
+    "price_history": [
+     260,
+     278,
+     258,
+     275,
+     258,
+     268
+    ]
+   },
+   {
+    "category": "food",
+    "brand": "Brand4",
+    "model": "Green Tea",
+    "title": "Green Tea",
+    "claims": [
+     "Best-selling",
+     "Lab tested"
+    ],
+    "country_of_origin": null,
+    "certifications": [],
+    "ingredients": [
+     "whole grain",
+     "salt",
+     "spices"
+    ],
+    "expiry_or_shelf_life": null,
+    "warranty": null,
+    "source": "marketplace-2",
+    "specs": {
+     "net_quantity": 200
+    },
+    "mrp": 499,
+    "price": 274,
+    "seller": null,
+    "return_policy": "7 days",
+    "price_history": []
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "name": "Protein Bar",
+  "category": "food",
+  "tier": "bad",
+  "listings": [
+   {
+    "category": "food",
+    "brand": "Brand5",
+    "model": "Protein Bar",
+    "title": "Protein Bar",
+    "claims": [
+     "No. 1 in India",
+     "Lab tested"
+    ],
+    "country_of_origin": null,
+    "certifications": [],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": null,
+    "source": "marketplace-1",
+    "specs": {},
+    "mrp": 1399,
+    "price": 582,
+    "seller": null,
+    "return_policy": "7 days",
+    "price_history": [
+     573,
+     578,
+     614,
+     580,
+     587,
+     607
+    ]
+   },
+   {
+    "category": "food",
+    "brand": "Brand5",
+    "model": "Protein Bar",
+    "title": "Protein Bar",
+    "claims": [
+     "No. 1 in India",
+     "Lab tested"
+    ],
+    "country_of_origin": null,
+    "certifications": [],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": null,
+    "source": "marketplace-2",
+    "specs": {},
+    "mrp": 1399,
+    "price": 588,
+    "seller": null,
+    "return_policy": "7 days",
+    "price_history": []
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "name": "Basmati Rice",
+  "category": "food",
+  "tier": "good",
+  "listings": [
+   {
+    "category": "food",
+    "brand": "Brand6",
+    "model": "Basmati Rice",
+    "title": "Basmati Rice",
+    "claims": [],
+    "country_of_origin": null,
+    "certifications": [
+     "FSSAI 16362131"
+    ],
+    "ingredients": [
+     "whole grain",
+     "salt",
+     "spices"
+    ],
+    "expiry_or_shelf_life": "9 months",
+    "warranty": null,
+    "source": "marketplace-1",
+    "specs": {
+     "net_quantity": 1000
+    },
+    "mrp": 899,
+    "price": 726,
+    "seller": "Seller A Pvt Ltd",
+    "return_policy": "7 days",
+    "price_history": [
+     734,
+     708,
+     697,
+     745,
+     688,
+     702
+    ]
+   },
+   {
+    "category": "food",
+    "brand": "Brand6",
+    "model": "Basmati Rice",
+    "title": "Basmati Rice",
+    "claims": [],
+    "country_of_origin": null,
+    "certifications": [
+     "FSSAI 16362131"
+    ],
+    "ingredients": [
+     "whole grain",
+     "salt",
+     "spices"
+    ],
+    "expiry_or_shelf_life": "9 months",
+    "warranty": null,
+    "source": "marketplace-2",
+    "specs": {
+     "net_quantity": 800
+    },
+    "mrp": 899,
+    "price": 750,
+    "seller": "Retail B LLP",
+    "return_policy": "7 days",
+    "price_history": [
+     762,
+     700,
+     683,
+     705,
+     721,
+     687
+    ]
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "name": "Olive Oil",
+  "category": "food",
+  "tier": "mixed",
+  "listings": [
+   {
+    "category": "food",
+    "brand": "Brand7",
+    "model": "Olive Oil",
+    "title": "Olive Oil",
+    "claims": [
+     "Chemical-free"
+    ],
+    "country_of_origin": "India",
+    "certifications": [
+     "FSSAI 89171767"
+    ],
+    "ingredients": [
+     "whole grain",
+     "salt",
+     "spices"
+    ],
+    "expiry_or_shelf_life": null,
+    "warranty": null,
+    "source": "marketplace-1",
+    "specs": {
+     "net_quantity": 250
+    },
+    "mrp": 1199,
+    "price": 906,
+    "seller": "Seller A Pvt Ltd",
+    "return_policy": null,
+    "price_history": [
+     858,
+     885,
+     866,
+     859,
+     900,
+     891
+    ]
+   },
+   {
+    "category": "food",
+    "brand": "Brand7",
+    "model": "Olive Oil",
+    "title": "Olive Oil",
+    "claims": [
+     "Chemical-free"
+    ],
+    "country_of_origin": "India",
+    "certifications": [
+     "FSSAI 89171767"
+    ],
+    "ingredients": [
+     "whole grain",
+     "salt",
+     "spices"
+    ],
+    "expiry_or_shelf_life": null,
+    "warranty": null,
+    "source": "marketplace-2",
+    "specs": {
+     "net_quantity": 250
+    },
+    "mrp": 1199,
+    "price": 908,
+    "seller": "Retail B LLP",
+    "return_policy": "7 days",
+    "price_history": [
+     956,
+     888,
+     860,
+     903,
+     860,
+     944
+    ]
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "name": "Honey",
+  "category": "food",
+  "tier": "good",
+  "listings": [
+   {
+    "category": "food",
+    "brand": "Brand8",
+    "model": "Honey",
+    "title": "Honey",
+    "claims": [],
+    "country_of_origin": "India",
+    "certifications": [
+     "FSSAI 22166626"
+    ],
+    "ingredients": [
+     "whole grain",
+     "salt",
+     "spices"
+    ],
+    "expiry_or_shelf_life": "9 months",
+    "warranty": null,
+    "source": "marketplace-1",
+    "specs": {
+     "net_quantity": 200
+    },
+    "mrp": 349,
+    "price": 319,
+    "seller": "Seller A Pvt Ltd",
+    "return_policy": "7 days",
+    "price_history": [
+     331,
+     303,
+     328,
+     301,
+     322,
+     318
+    ]
+   },
+   {
+    "category": "food",
+    "brand": "Brand8",
+    "model": "Honey",
+    "title": "Honey",
+    "claims": [],
+    "country_of_origin": "India",
+    "certifications": [
+     "FSSAI 22166626"
+    ],
+    "ingredients": [
+     "whole grain",
+     "salt",
+     "spices"
+    ],
+    "expiry_or_shelf_life": "9 months",
+    "warranty": null,
+    "source": "marketplace-2",
+    "specs": {
+     "net_quantity": 200
+    },
+    "mrp": 349,
+    "price": 323,
+    "seller": "Retail B LLP",
+    "return_policy": "7 days",
+    "price_history": []
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "name": "Muesli",
+  "category": "food",
+  "tier": "mixed",
+  "listings": [
+   {
+    "category": "food",
+    "brand": "Brand9",
+    "model": "Muesli",
+    "title": "Muesli",
+    "claims": [],
+    "country_of_origin": "India",
+    "certifications": [],
+    "ingredients": [
+     "whole grain",
+     "salt",
+     "spices"
+    ],
+    "expiry_or_shelf_life": "9 months",
+    "warranty": null,
+    "source": "marketplace-1",
+    "specs": {
+     "net_quantity": 1000
+    },
+    "mrp": 599,
+    "price": 380,
+    "seller": "Seller A Pvt Ltd",
+    "return_policy": null,
+    "price_history": [
+     366,
+     367,
+     399,
+     366,
+     363,
+     373
+    ]
+   },
+   {
+    "category": "food",
+    "brand": "Brand9",
+    "model": "Muesli",
+    "title": "Muesli",
+    "claims": [],
+    "country_of_origin": "India",
+    "certifications": [],
+    "ingredients": [
+     "whole grain",
+     "salt",
+     "spices"
+    ],
+    "expiry_or_shelf_life": "9 months",
+    "warranty": null,
+    "source": "marketplace-2",
+    "specs": {
+     "net_quantity": 1000
+    },
+    "mrp": 599,
+    "price": 400,
+    "seller": null,
+    "return_policy": null,
+    "price_history": []
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "name": "Sunscreen SPF50",
+  "category": "cosmetics",
+  "tier": "good",
+  "listings": [
+   {
+    "category": "cosmetics",
+    "brand": "Brand1",
+    "model": "Sunscreen SPF50",
+    "title": "Sunscreen SPF50",
+    "claims": [],
+    "country_of_origin": null,
+    "certifications": [],
+    "ingredients": [
+     "aqua",
+     "glycerin",
+     "niacinamide"
+    ],
+    "expiry_or_shelf_life": null,
+    "warranty": null,
+    "source": "marketplace-1",
+    "specs": {
+     "net_quantity": 200
+    },
+    "mrp": 599,
+    "price": 448,
+    "seller": "Seller A Pvt Ltd",
+    "return_policy": "7 days",
+    "price_history": [
+     437,
+     463,
+     422,
+     428,
+     445,
+     422
+    ]
+   },
+   {
+    "category": "cosmetics",
+    "brand": "Brand1",
+    "model": "Sunscreen SPF50",
+    "title": "Sunscreen SPF50",
+    "claims": [],
+    "country_of_origin": null,
+    "certifications": [],
+    "ingredients": [
+     "aqua",
+     "glycerin",
+     "niacinamide"
+    ],
+    "expiry_or_shelf_life": null,
+    "warranty": null,
+    "source": "marketplace-2",
+    "specs": {
+     "net_quantity": 200
+    },
+    "mrp": 599,
+    "price": 470,
+    "seller": "Retail B LLP",
+    "return_policy": "7 days",
+    "price_history": [
+     454,
+     445,
+     454,
+     456,
+     464,
+     472
+    ]
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "name": "Face Wash",
+  "category": "cosmetics",
+  "tier": "good",
+  "listings": [
+   {
+    "category": "cosmetics",
+    "brand": "Brand2",
+    "model": "Face Wash",
+    "title": "Face Wash",
+    "claims": [],
+    "country_of_origin": "India",
+    "certifications": [],
+    "ingredients": [
+     "aqua",
+     "glycerin",
+     "niacinamide"
+    ],
+    "expiry_or_shelf_life": "24 months",
+    "warranty": null,
+    "source": "marketplace-1",
+    "specs": {},
+    "mrp": 249,
+    "price": 219,
+    "seller": "Seller A Pvt Ltd",
+    "return_policy": "7 days",
+    "price_history": [
+     226,
+     229,
+     208,
+     230,
+     224,
+     209
+    ]
+   },
+   {
+    "category": "cosmetics",
+    "brand": "Brand2",
+    "model": "Face Wash",
+    "title": "Face Wash",
+    "claims": [],
+    "country_of_origin": "India",
+    "certifications": [],
+    "ingredients": [
+     "aqua",
+     "glycerin",
+     "niacinamide"
+    ],
+    "expiry_or_shelf_life": "24 months",
+    "warranty": null,
+    "source": "marketplace-2",
+    "specs": {},
+    "mrp": 249,
+    "price": 224,
+    "seller": "Retail B LLP",
+    "return_policy": "7 days",
+    "price_history": [
+     220,
+     228,
+     226,
+     230,
+     218,
+     222
+    ]
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "name": "Vitamin C Serum",
+  "category": "cosmetics",
+  "tier": "good",
+  "listings": [
+   {
+    "category": "cosmetics",
+    "brand": "Brand3",
+    "model": "Vitamin C Serum",
+    "title": "Vitamin C Serum",
+    "claims": [
+     "Lab tested"
+    ],
+    "country_of_origin": "India",
+    "certifications": [],
+    "ingredients": [
+     "aqua",
+     "glycerin",
+     "niacinamide"
+    ],
+    "expiry_or_shelf_life": null,
+    "warranty": null,
+    "source": "marketplace-1",
+    "specs": {
+     "net_quantity": 200
+    },
+    "mrp": 799,
+    "price": 664,
+    "seller": "Seller A Pvt Ltd",
+    "return_policy": "7 days",
+    "price_history": [
+     685,
+     662,
+     626,
+     688,
+     629,
+     687
+    ]
+   },
+   {
+    "category": "cosmetics",
+    "brand": "Brand3",
+    "model": "Vitamin C Serum",
+    "title": "Vitamin C Serum",
+    "claims": [
+     "Lab tested"
+    ],
+    "country_of_origin": "India",
+    "certifications": [],
+    "ingredients": [
+     "aqua",
+     "glycerin",
+     "niacinamide"
+    ],
+    "expiry_or_shelf_life": null,
+    "warranty": null,
+    "source": "marketplace-2",
+    "specs": {
+     "net_quantity": 200
+    },
+    "mrp": 799,
+    "price": 670,
+    "seller": "Retail B LLP",
+    "return_policy": "7 days",
+    "price_history": [
+     636,
+     665,
+     681,
+     691,
+     679,
+     699
+    ]
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "name": "Shampoo",
+  "category": "cosmetics",
+  "tier": "bad",
+  "listings": [
+   {
+    "category": "cosmetics",
+    "brand": "Brand4",
+    "model": "Shampoo",
+    "title": "Shampoo",
+    "claims": [
+     "Chemical-free",
+     "Lab tested"
+    ],
+    "country_of_origin": null,
+    "certifications": [],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": null,
+    "source": "marketplace-1",
+    "specs": {
+     "net_quantity": 100
+    },
+    "mrp": 799,
+    "price": 364,
+    "seller": null,
+    "return_policy": "7 days",
+    "price_history": [
+     343,
+     384,
+     364,
+     359,
+     377,
+     366
+    ]
+   },
+   {
+    "category": "cosmetics",
+    "brand": "Brand4",
+    "model": "Shampoo",
+    "title": "Shampoo",
+    "claims": [
+     "Chemical-free",
+     "Lab tested"
+    ],
+    "country_of_origin": null,
+    "certifications": [],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": null,
+    "source": "marketplace-2",
+    "specs": {
+     "net_quantity": 100
+    },
+    "mrp": 799,
+    "price": 374,
+    "seller": "Retail B LLP",
+    "return_policy": null,
+    "price_history": []
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "name": "Lip Balm",
+  "category": "cosmetics",
+  "tier": "bad",
+  "listings": [
+   {
+    "category": "cosmetics",
+    "brand": "Brand5",
+    "model": "Lip Balm",
+    "title": "Lip Balm",
+    "claims": [
+     "100% organic",
+     "No. 1 in India",
+     "Lab tested"
+    ],
+    "country_of_origin": null,
+    "certifications": [],
+    "ingredients": [],
+    "expiry_or_shelf_life": "24 months",
+    "warranty": null,
+    "source": "marketplace-1",
+    "specs": {},
+    "mrp": 359,
+    "price": 156,
+    "seller": null,
+    "return_policy": null,
+    "price_history": [
+     150,
+     159,
+     152,
+     153,
+     158,
+     148
+    ]
+   },
+   {
+    "category": "cosmetics",
+    "brand": "Brand5",
+    "model": "Lip Balm",
+    "title": "Lip Balm",
+    "claims": [
+     "100% organic",
+     "No. 1 in India",
+     "Lab tested"
+    ],
+    "country_of_origin": null,
+    "certifications": [],
+    "ingredients": [],
+    "expiry_or_shelf_life": "24 months",
+    "warranty": null,
+    "source": "marketplace-2",
+    "specs": {},
+    "mrp": 359,
+    "price": 162,
+    "seller": null,
+    "return_policy": null,
+    "price_history": [
+     150,
+     156,
+     154,
+     153,
+     154,
+     156
+    ]
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "name": "Moisturiser",
+  "category": "cosmetics",
+  "tier": "good",
+  "listings": [
+   {
+    "category": "cosmetics",
+    "brand": "Brand6",
+    "model": "Moisturiser",
+    "title": "Moisturiser",
+    "claims": [],
+    "country_of_origin": "India",
+    "certifications": [],
+    "ingredients": [
+     "aqua",
+     "glycerin",
+     "niacinamide"
+    ],
+    "expiry_or_shelf_life": "24 months",
+    "warranty": null,
+    "source": "marketplace-1",
+    "specs": {
+     "net_quantity": 100
+    },
+    "mrp": 499,
+    "price": 407,
+    "seller": "Seller A Pvt Ltd",
+    "return_policy": "7 days",
+    "price_history": [
+     389,
+     394,
+     418,
+     395,
+     387,
+     423
+    ]
+   },
+   {
+    "category": "cosmetics",
+    "brand": "Brand6",
+    "model": "Moisturiser",
+    "title": "Moisturiser",
+    "claims": [],
+    "country_of_origin": "India",
+    "certifications": [],
+    "ingredients": [
+     "aqua",
+     "glycerin",
+     "niacinamide"
+    ],
+    "expiry_or_shelf_life": "24 months",
+    "warranty": null,
+    "source": "marketplace-2",
+    "specs": {
+     "net_quantity": 80
+    },
+    "mrp": 499,
+    "price": 417,
+    "seller": "Retail B LLP",
+    "return_policy": "7 days",
+    "price_history": [
+     416,
+     383,
+     392,
+     415,
+     427,
+     429
+    ]
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "name": "Hair Oil",
+  "category": "cosmetics",
+  "tier": "mixed",
+  "listings": [
+   {
+    "category": "cosmetics",
+    "brand": "Brand7",
+    "model": "Hair Oil",
+    "title": "Hair Oil",
+    "claims": [
+     "Dermatologist tested"
+    ],
+    "country_of_origin": "India",
+    "certifications": [],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": null,
+    "source": "marketplace-1",
+    "specs": {},
+    "mrp": 399,
+    "price": 266,
+    "seller": null,
+    "return_policy": null,
+    "price_history": [
+     271,
+     268,
+     254,
+     271,
+     252,
+     253
+    ]
+   },
+   {
+    "category": "cosmetics",
+    "brand": "Brand7",
+    "model": "Hair Oil",
+    "title": "Hair Oil",
+    "claims": [
+     "Dermatologist tested"
+    ],
+    "country_of_origin": "India",
+    "certifications": [],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": null,
+    "source": "marketplace-2",
+    "specs": {},
+    "mrp": 399,
+    "price": 272,
+    "seller": "Retail B LLP",
+    "return_policy": "7 days",
+    "price_history": [
+     261,
+     270,
+     251,
+     256,
+     263,
+     261
+    ]
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "name": "Body Lotion",
+  "category": "cosmetics",
+  "tier": "mixed",
+  "listings": [
+   {
+    "category": "cosmetics",
+    "brand": "Brand8",
+    "model": "Body Lotion",
+    "title": "Body Lotion",
+    "claims": [
+     "Dermatologist tested"
+    ],
+    "country_of_origin": "India",
+    "certifications": [],
+    "ingredients": [
+     "aqua",
+     "glycerin",
+     "niacinamide"
+    ],
+    "expiry_or_shelf_life": null,
+    "warranty": null,
+    "source": "marketplace-1",
+    "specs": {
+     "net_quantity": 250
+    },
+    "mrp": 599,
+    "price": 354,
+    "seller": null,
+    "return_policy": "7 days",
+    "price_history": [
+     339,
+     372,
+     338,
+     346,
+     355,
+     348
+    ]
+   },
+   {
+    "category": "cosmetics",
+    "brand": "Brand8",
+    "model": "Body Lotion",
+    "title": "Body Lotion",
+    "claims": [
+     "Dermatologist tested"
+    ],
+    "country_of_origin": "India",
+    "certifications": [],
+    "ingredients": [
+     "aqua",
+     "glycerin",
+     "niacinamide"
+    ],
+    "expiry_or_shelf_life": null,
+    "warranty": null,
+    "source": "marketplace-2",
+    "specs": {
+     "net_quantity": 200
+    },
+    "mrp": 599,
+    "price": 363,
+    "seller": null,
+    "return_policy": null,
+    "price_history": [
+     366,
+     345,
+     337,
+     370,
+     374,
+     371
+    ]
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "name": "Phone X1",
+  "category": "electronics",
+  "tier": "mixed",
+  "listings": [
+   {
+    "category": "electronics",
+    "brand": "Brand9",
+    "model": "Phone X1",
+    "title": "Phone X1",
+    "claims": [],
+    "country_of_origin": "India",
+    "certifications": [
+     "BIS R-42289060"
+    ],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": null,
+    "source": "marketplace-1",
+    "specs": {
+     "battery": 5000
+    },
+    "mrp": 23199,
+    "price": 15691,
+    "seller": null,
+    "return_policy": "7 days",
+    "price_history": [
+     15832,
+     14965,
+     14953,
+     15195,
+     15584,
+     15699
+    ]
+   },
+   {
+    "category": "electronics",
+    "brand": "Brand9",
+    "model": "Phone X1",
+    "title": "Phone X1",
+    "claims": [],
+    "country_of_origin": "India",
+    "certifications": [
+     "BIS R-42289060"
+    ],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": null,
+    "source": "marketplace-2",
+    "specs": {
+     "battery": 5500
+    },
+    "mrp": 23199,
+    "price": 16407,
+    "seller": "Retail B LLP",
+    "return_policy": null,
+    "price_history": [
+     15268,
+     15391,
+     15767,
+     15532,
+     15729,
+     16343
+    ]
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "name": "Earbuds Pro",
+  "category": "electronics",
+  "tier": "bad",
+  "listings": [
+   {
+    "category": "electronics",
+    "brand": "Brand1",
+    "model": "Earbuds Pro",
+    "title": "Earbuds Pro",
+    "claims": [
+     "No. 1 in India",
+     "Best-selling",
+     "Dermatologist tested"
+    ],
+    "country_of_origin": "India",
+    "certifications": [],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": null,
+    "source": "marketplace-1",
+    "specs": {
+     "battery": 500
+    },
+    "mrp": 6499,
+    "price": 2393,
+    "seller": null,
+    "return_policy": null,
+    "price_history": [
+     2331,
+     2437,
+     2410,
+     2330,
+     2455,
+     2334
+    ]
+   },
+   {
+    "category": "electronics",
+    "brand": "Brand1",
+    "model": "Earbuds Pro",
+    "title": "Earbuds Pro",
+    "claims": [
+     "No. 1 in India",
+     "Best-selling",
+     "Dermatologist tested"
+    ],
+    "country_of_origin": "India",
+    "certifications": [],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": null,
+    "source": "marketplace-2",
+    "specs": {
+     "battery": 500
+    },
+    "mrp": 6499,
+    "price": 2395,
+    "seller": null,
+    "return_policy": null,
+    "price_history": [
+     2466,
+     2361,
+     2507,
+     2464,
+     2263,
+     2533
+    ]
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "name": "Power Bank 20000",
+  "category": "electronics",
+  "tier": "good",
+  "listings": [
+   {
+    "category": "electronics",
+    "brand": "Brand2",
+    "model": "Power Bank 20000",
+    "title": "Power Bank 20000",
+    "claims": [],
+    "country_of_origin": null,
+    "certifications": [
+     "BIS R-41762255"
+    ],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": "1 year",
+    "source": "marketplace-1",
+    "specs": {
+     "battery": 20000
+    },
+    "mrp": 2199,
+    "price": 1871,
+    "seller": "Seller A Pvt Ltd",
+    "return_policy": "7 days",
+    "price_history": [
+     1813,
+     1917,
+     1770,
+     1852,
+     1785,
+     1952
+    ]
+   },
+   {
+    "category": "electronics",
+    "brand": "Brand2",
+    "model": "Power Bank 20000",
+    "title": "Power Bank 20000",
+    "claims": [],
+    "country_of_origin": null,
+    "certifications": [
+     "BIS R-41762255"
+    ],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": "1 year",
+    "source": "marketplace-2",
+    "specs": {
+     "battery": 20000
+    },
+    "mrp": 2199,
+    "price": 1911,
+    "seller": "Retail B LLP",
+    "return_policy": "7 days",
+    "price_history": [
+     1852,
+     1893,
+     1902,
+     1911,
+     1840,
+     1925
+    ]
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "name": "Smartwatch S2",
+  "category": "electronics",
+  "tier": "good",
+  "listings": [
+   {
+    "category": "electronics",
+    "brand": "Brand3",
+    "model": "Smartwatch S2",
+    "title": "Smartwatch S2",
+    "claims": [],
+    "country_of_origin": "India",
+    "certifications": [
+     "BIS R-49511954"
+    ],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": "1 year",
+    "source": "marketplace-1",
+    "specs": {
+     "battery": 300
+    },
+    "mrp": 4399,
+    "price": 3915,
+    "seller": "Seller A Pvt Ltd",
+    "return_policy": "7 days",
+    "price_history": [
+     3769,
+     3811,
+     3792,
+     4127,
+     3916,
+     3986
+    ]
+   },
+   {
+    "category": "electronics",
+    "brand": "Brand3",
+    "model": "Smartwatch S2",
+    "title": "Smartwatch S2",
+    "claims": [],
+    "country_of_origin": "India",
+    "certifications": [
+     "BIS R-49511954"
+    ],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": "1 year",
+    "source": "marketplace-2",
+    "specs": {
+     "battery": 300
+    },
+    "mrp": 4399,
+    "price": 3961,
+    "seller": "Retail B LLP",
+    "return_policy": "7 days",
+    "price_history": [
+     3802,
+     3692,
+     3697,
+     3784,
+     3810,
+     4035
+    ]
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "name": "Bluetooth Speaker",
+  "category": "electronics",
+  "tier": "good",
+  "listings": [
+   {
+    "category": "electronics",
+    "brand": "Brand4",
+    "model": "Bluetooth Speaker",
+    "title": "Bluetooth Speaker",
+    "claims": [
+     "Lab tested"
+    ],
+    "country_of_origin": "India",
+    "certifications": [
+     "BIS R-49294752"
+    ],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": "1 year",
+    "source": "marketplace-1",
+    "specs": {
+     "battery": 3600
+    },
+    "mrp": 3799,
+    "price": 2919,
+    "seller": "Seller A Pvt Ltd",
+    "return_policy": "7 days",
+    "price_history": [
+     3037,
+     3013,
+     2899,
+     3005,
+     2880,
+     2796
+    ]
+   },
+   {
+    "category": "electronics",
+    "brand": "Brand4",
+    "model": "Bluetooth Speaker",
+    "title": "Bluetooth Speaker",
+    "claims": [
+     "Lab tested"
+    ],
+    "country_of_origin": "India",
+    "certifications": [
+     "BIS R-49294752"
+    ],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": "1 year",
+    "source": "marketplace-2",
+    "specs": {
+     "battery": 3240
+    },
+    "mrp": 3799,
+    "price": 2945,
+    "seller": "Retail B LLP",
+    "return_policy": "7 days",
+    "price_history": [
+     3009,
+     3033,
+     2808,
+     2972,
+     2947,
+     2905
+    ]
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "name": "Tablet T8",
+  "category": "electronics",
+  "tier": "mixed",
+  "listings": [
+   {
+    "category": "electronics",
+    "brand": "Brand5",
+    "model": "Tablet T8",
+    "title": "Tablet T8",
+    "claims": [
+     "No. 1 in India",
+     "Dermatologist tested"
+    ],
+    "country_of_origin": "India",
+    "certifications": [
+     "BIS R-42370848"
+    ],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": "1 year",
+    "source": "marketplace-1",
+    "specs": {
+     "battery": 7000
+    },
+    "mrp": 17999,
+    "price": 10066,
+    "seller": null,
+    "return_policy": null,
+    "price_history": [
+     9894,
+     10338,
+     9904,
+     9603,
+     10318,
+     10149
+    ]
+   },
+   {
+    "category": "electronics",
+    "brand": "Brand5",
+    "model": "Tablet T8",
+    "title": "Tablet T8",
+    "claims": [
+     "No. 1 in India",
+     "Dermatologist tested"
+    ],
+    "country_of_origin": "India",
+    "certifications": [
+     "BIS R-42370848"
+    ],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": "1 year",
+    "source": "marketplace-2",
+    "specs": {
+     "battery": 7700
+    },
+    "mrp": 17999,
+    "price": 10620,
+    "seller": "Retail B LLP",
+    "return_policy": "7 days",
+    "price_history": [
+     10432,
+     9830,
+     9845,
+     9944,
+     10591,
+     10542
+    ]
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "name": "Tablet T10",
+  "category": "electronics",
+  "tier": "bad",
+  "listings": [
+   {
+    "category": "electronics",
+    "brand": "Brand6",
+    "model": "Tablet T10",
+    "title": "Tablet T10",
+    "claims": [
+     "World's best"
+    ],
+    "country_of_origin": null,
+    "certifications": [],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": null,
+    "source": "marketplace-1",
+    "specs": {
+     "battery": 8000
+    },
+    "mrp": 42899,
+    "price": 15237,
+    "seller": null,
+    "return_policy": "7 days",
+    "price_history": [
+     15807,
+     14727,
+     14428,
+     14612,
+     14863,
+     14363
+    ]
+   },
+   {
+    "category": "electronics",
+    "brand": "Brand6",
+    "model": "Tablet T10",
+    "title": "Tablet T10",
+    "claims": [
+     "World's best"
+    ],
+    "country_of_origin": null,
+    "certifications": [],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": null,
+    "source": "marketplace-2",
+    "specs": {
+     "battery": 8000
+    },
+    "mrp": 42899,
+    "price": 16006,
+    "seller": null,
+    "return_policy": null,
+    "price_history": [
+     15320,
+     14934,
+     14823,
+     14515,
+     14896,
+     14370
+    ]
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "name": "Fitness Band",
+  "category": "electronics",
+  "tier": "good",
+  "listings": [
+   {
+    "category": "electronics",
+    "brand": "Brand7",
+    "model": "Fitness Band",
+    "title": "Fitness Band",
+    "claims": [],
+    "country_of_origin": "India",
+    "certifications": [
+     "BIS R-46673521"
+    ],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": "1 year",
+    "source": "marketplace-1",
+    "specs": {
+     "battery": 250
+    },
+    "mrp": 2399,
+    "price": 2062,
+    "seller": "Seller A Pvt Ltd",
+    "return_policy": "7 days",
+    "price_history": [
+     2059,
+     2137,
+     1956,
+     2091,
+     1949,
+     2125
+    ]
+   },
+   {
+    "category": "electronics",
+    "brand": "Brand7",
+    "model": "Fitness Band",
+    "title": "Fitness Band",
+    "claims": [],
+    "country_of_origin": "India",
+    "certifications": [
+     "BIS R-46673521"
+    ],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": "1 year",
+    "source": "marketplace-2",
+    "specs": {
+     "battery": 275
+    },
+    "mrp": 2399,
+    "price": 2183,
+    "seller": "Retail B LLP",
+    "return_policy": null,
+    "price_history": [
+     1960,
+     2053,
+     2072,
+     1944,
+     2027,
+     1940
+    ]
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "name": "Vitamin D3 Tablets",
+  "category": "healthcare",
+  "tier": "bad",
+  "listings": [
+   {
+    "category": "healthcare",
+    "brand": "Brand8",
+    "model": "Vitamin D3 Tablets",
+    "title": "Vitamin D3 Tablets",
+    "claims": [
+     "100% safe",
+     "Lab tested"
+    ],
+    "country_of_origin": null,
+    "certifications": [],
+    "ingredients": [],
+    "expiry_or_shelf_life": "18 months",
+    "warranty": null,
+    "source": "marketplace-1",
+    "specs": {},
+    "mrp": 999,
+    "price": 438,
+    "seller": null,
+    "return_policy": null,
+    "price_history": [
+     435,
+     442,
+     459,
+     413,
+     417,
+     421
+    ]
+   },
+   {
+    "category": "healthcare",
+    "brand": "Brand8",
+    "model": "Vitamin D3 Tablets",
+    "title": "Vitamin D3 Tablets",
+    "claims": [
+     "100% safe",
+     "Lab tested"
+    ],
+    "country_of_origin": null,
+    "certifications": [],
+    "ingredients": [],
+    "expiry_or_shelf_life": "18 months",
+    "warranty": null,
+    "source": "marketplace-2",
+    "specs": {},
+    "mrp": 999,
+    "price": 443,
+    "seller": null,
+    "return_policy": "7 days",
+    "price_history": []
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "name": "Protein Powder",
+  "category": "healthcare",
+  "tier": "good",
+  "listings": [
+   {
+    "category": "healthcare",
+    "brand": "Brand9",
+    "model": "Protein Powder",
+    "title": "Protein Powder",
+    "claims": [],
+    "country_of_origin": "India",
+    "certifications": [
+     "CDSCO licence 512/MFG"
+    ],
+    "ingredients": [
+     "active compound",
+     "excipients"
+    ],
+    "expiry_or_shelf_life": "18 months",
+    "warranty": null,
+    "source": "marketplace-1",
+    "specs": {
+     "net_quantity": 200
+    },
+    "mrp": 2499,
+    "price": 2129,
+    "seller": "Seller A Pvt Ltd",
+    "return_policy": "7 days",
+    "price_history": [
+     2013,
+     2243,
+     2206,
+     2099,
+     2136,
+     2133
+    ]
+   },
+   {
+    "category": "healthcare",
+    "brand": "Brand9",
+    "model": "Protein Powder",
+    "title": "Protein Powder",
+    "claims": [],
+    "country_of_origin": "India",
+    "certifications": [
+     "CDSCO licence 512/MFG"
+    ],
+    "ingredients": [
+     "active compound",
+     "excipients"
+    ],
+    "expiry_or_shelf_life": "18 months",
+    "warranty": null,
+    "source": "marketplace-2",
+    "specs": {
+     "net_quantity": 160
+    },
+    "mrp": 2499,
+    "price": 2164,
+    "seller": "Retail B LLP",
+    "return_policy": "7 days",
+    "price_history": [
+     2004,
+     2122,
+     2096,
+     2204,
+     2183,
+     2156
+    ]
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "name": "Omega-3 Capsules",
+  "category": "healthcare",
+  "tier": "good",
+  "listings": [
+   {
+    "category": "healthcare",
+    "brand": "Brand1",
+    "model": "Omega-3 Capsules",
+    "title": "Omega-3 Capsules",
+    "claims": [],
+    "country_of_origin": "India",
+    "certifications": [
+     "CDSCO licence 101/MFG"
+    ],
+    "ingredients": [
+     "active compound",
+     "excipients"
+    ],
+    "expiry_or_shelf_life": "18 months",
+    "warranty": null,
+    "source": "marketplace-1",
+    "specs": {},
+    "mrp": 899,
+    "price": 784,
+    "seller": "Seller A Pvt Ltd",
+    "return_policy": "7 days",
+    "price_history": [
+     786,
+     820,
+     802,
+     744,
+     807,
+     788
+    ]
+   },
+   {
+    "category": "healthcare",
+    "brand": "Brand1",
+    "model": "Omega-3 Capsules",
+    "title": "Omega-3 Capsules",
+    "claims": [],
+    "country_of_origin": "India",
+    "certifications": [
+     "CDSCO licence 101/MFG"
+    ],
+    "ingredients": [
+     "active compound",
+     "excipients"
+    ],
+    "expiry_or_shelf_life": "18 months",
+    "warranty": null,
+    "source": "marketplace-2",
+    "specs": {},
+    "mrp": 899,
+    "price": 807,
+    "seller": null,
+    "return_policy": "7 days",
+    "price_history": [
+     801,
+     810,
+     778,
+     740,
+     775,
+     783
+    ]
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "name": "Hand Sanitizer",
+  "category": "healthcare",
+  "tier": "bad",
+  "listings": [
+   {
+    "category": "healthcare",
+    "brand": "Brand2",
+    "model": "Hand Sanitizer",
+    "title": "Hand Sanitizer",
+    "claims": [
+     "100% safe"
+    ],
+    "country_of_origin": null,
+    "certifications": [],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": null,
+    "source": "marketplace-1",
+    "specs": {},
+    "mrp": 299,
+    "price": 125,
+    "seller": "Seller A Pvt Ltd",
+    "return_policy": "7 days",
+    "price_history": [
+     127,
+     117,
+     123,
+     128,
+     121,
+     125
+    ]
+   },
+   {
+    "category": "healthcare",
+    "brand": "Brand2",
+    "model": "Hand Sanitizer",
+    "title": "Hand Sanitizer",
+    "claims": [
+     "100% safe"
+    ],
+    "country_of_origin": null,
+    "certifications": [],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": null,
+    "source": "marketplace-2",
+    "specs": {},
+    "mrp": 299,
+    "price": 128,
+    "seller": null,
+    "return_policy": "7 days",
+    "price_history": []
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "name": "Multivitamin Tablets",
+  "category": "healthcare",
+  "tier": "good",
+  "listings": [
+   {
+    "category": "healthcare",
+    "brand": "Brand3",
+    "model": "Multivitamin Tablets",
+    "title": "Multivitamin Tablets",
+    "claims": [],
+    "country_of_origin": "India",
+    "certifications": [
+     "CDSCO licence 304/MFG"
+    ],
+    "ingredients": [
+     "active compound",
+     "excipients"
+    ],
+    "expiry_or_shelf_life": "18 months",
+    "warranty": null,
+    "source": "marketplace-1",
+    "specs": {
+     "net_quantity": 30
+    },
+    "mrp": 599,
+    "price": 526,
+    "seller": "Seller A Pvt Ltd",
+    "return_policy": "7 days",
+    "price_history": [
+     522,
+     518,
+     500,
+     533,
+     502,
+     534
+    ]
+   },
+   {
+    "category": "healthcare",
+    "brand": "Brand3",
+    "model": "Multivitamin Tablets",
+    "title": "Multivitamin Tablets",
+    "claims": [],
+    "country_of_origin": "India",
+    "certifications": [
+     "CDSCO licence 304/MFG"
+    ],
+    "ingredients": [
+     "active compound",
+     "excipients"
+    ],
+    "expiry_or_shelf_life": "18 months",
+    "warranty": null,
+    "source": "marketplace-2",
+    "specs": {
+     "net_quantity": 30
+    },
+    "mrp": 599,
+    "price": 531,
+    "seller": "Retail B LLP",
+    "return_policy": null,
+    "price_history": [
+     538,
+     500,
+     496,
+     556,
+     521,
+     543
+    ]
+   }
+  ]
+ },
+ {
+  "id": 30,
+  "name": "Ashwagandha Capsules",
+  "category": "healthcare",
+  "tier": "bad",
+  "listings": [
+   {
+    "category": "healthcare",
+    "brand": "Brand4",
+    "model": "Ashwagandha Capsules",
+    "title": "Ashwagandha Capsules",
+    "claims": [
+     "Cures fatigue",
+     "Lab tested"
+    ],
+    "country_of_origin": "India",
+    "certifications": [],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": null,
+    "source": "marketplace-1",
+    "specs": {},
+    "mrp": 1099,
+    "price": 500,
+    "seller": null,
+    "return_policy": null,
+    "price_history": [
+     509,
+     476,
+     492,
+     500,
+     517,
+     519
+    ]
+   },
+   {
+    "category": "healthcare",
+    "brand": "Brand4",
+    "model": "Ashwagandha Capsules",
+    "title": "Ashwagandha Capsules",
+    "claims": [
+     "Cures fatigue",
+     "Lab tested"
+    ],
+    "country_of_origin": "India",
+    "certifications": [],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": null,
+    "source": "marketplace-2",
+    "specs": {},
+    "mrp": 1099,
+    "price": 518,
+    "seller": null,
+    "return_policy": "7 days",
+    "price_history": []
+   }
+  ]
+ },
+ {
+  "id": 31,
+  "name": "ORS Powder",
+  "category": "healthcare",
+  "tier": "mixed",
+  "listings": [
+   {
+    "category": "healthcare",
+    "brand": "Brand5",
+    "model": "ORS Powder",
+    "title": "ORS Powder",
+    "claims": [],
+    "country_of_origin": "India",
+    "certifications": [
+     "CDSCO licence 742/MFG"
+    ],
+    "ingredients": [],
+    "expiry_or_shelf_life": "18 months",
+    "warranty": null,
+    "source": "marketplace-1",
+    "specs": {
+     "net_quantity": 60
+    },
+    "mrp": 139,
+    "price": 88,
+    "seller": "Seller A Pvt Ltd",
+    "return_policy": "7 days",
+    "price_history": [
+     83,
+     91,
+     85,
+     92,
+     87,
+     90
+    ]
+   },
+   {
+    "category": "healthcare",
+    "brand": "Brand5",
+    "model": "ORS Powder",
+    "title": "ORS Powder",
+    "claims": [],
+    "country_of_origin": "India",
+    "certifications": [
+     "CDSCO licence 742/MFG"
+    ],
+    "ingredients": [],
+    "expiry_or_shelf_life": "18 months",
+    "warranty": null,
+    "source": "marketplace-2",
+    "specs": {
+     "net_quantity": 60
+    },
+    "mrp": 139,
+    "price": 89,
+    "seller": "Retail B LLP",
+    "return_policy": "7 days",
+    "price_history": [
+     92,
+     84,
+     90,
+     92,
+     86,
+     84
+    ]
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "name": "Cough Syrup",
+  "category": "healthcare",
+  "tier": "good",
+  "listings": [
+   {
+    "category": "healthcare",
+    "brand": "Brand6",
+    "model": "Cough Syrup",
+    "title": "Cough Syrup",
+    "claims": [
+     "Made in India"
+    ],
+    "country_of_origin": "India",
+    "certifications": [
+     "CDSCO licence 284/MFG"
+    ],
+    "ingredients": [
+     "active compound",
+     "excipients"
+    ],
+    "expiry_or_shelf_life": "18 months",
+    "warranty": null,
+    "source": "marketplace-1",
+    "specs": {
+     "net_quantity": 200
+    },
+    "mrp": 169,
+    "price": 142,
+    "seller": "Seller A Pvt Ltd",
+    "return_policy": "7 days",
+    "price_history": [
+     148,
+     143,
+     144,
+     146,
+     136,
+     140
+    ]
+   },
+   {
+    "category": "healthcare",
+    "brand": "Brand6",
+    "model": "Cough Syrup",
+    "title": "Cough Syrup",
+    "claims": [
+     "Made in India"
+    ],
+    "country_of_origin": "India",
+    "certifications": [
+     "CDSCO licence 284/MFG"
+    ],
+    "ingredients": [
+     "active compound",
+     "excipients"
+    ],
+    "expiry_or_shelf_life": "18 months",
+    "warranty": null,
+    "source": "marketplace-2",
+    "specs": {
+     "net_quantity": 200
+    },
+    "mrp": 169,
+    "price": 142,
+    "seller": "Retail B LLP",
+    "return_policy": null,
+    "price_history": [
+     139,
+     135,
+     137,
+     149,
+     134,
+     146
+    ]
+   }
+  ]
+ },
+ {
+  "id": 33,
+  "name": "Air Fryer 4L",
+  "category": "household",
+  "tier": "bad",
+  "listings": [
+   {
+    "category": "household",
+    "brand": "Brand7",
+    "model": "Air Fryer 4L",
+    "title": "Air Fryer 4L",
+    "claims": [
+     "Best-selling",
+     "Chemical-free"
+    ],
+    "country_of_origin": null,
+    "certifications": [
+     "ISI mark"
+    ],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": null,
+    "source": "marketplace-1",
+    "specs": {},
+    "mrp": 12899,
+    "price": 4950,
+    "seller": "Seller A Pvt Ltd",
+    "return_policy": "7 days",
+    "price_history": [
+     5143,
+     4722,
+     4721,
+     5210,
+     4849,
+     4962
+    ]
+   },
+   {
+    "category": "household",
+    "brand": "Brand7",
+    "model": "Air Fryer 4L",
+    "title": "Air Fryer 4L",
+    "claims": [
+     "Best-selling",
+     "Chemical-free"
+    ],
+    "country_of_origin": null,
+    "certifications": [
+     "ISI mark"
+    ],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": null,
+    "source": "marketplace-2",
+    "specs": {},
+    "mrp": 12899,
+    "price": 5074,
+    "seller": null,
+    "return_policy": "7 days",
+    "price_history": [
+     5019,
+     4910,
+     4876,
+     4844,
+     5122,
+     5177
+    ]
+   }
+  ]
+ },
+ {
+  "id": 34,
+  "name": "Mixer Grinder",
+  "category": "household",
+  "tier": "bad",
+  "listings": [
+   {
+    "category": "household",
+    "brand": "Brand8",
+    "model": "Mixer Grinder",
+    "title": "Mixer Grinder",
+    "claims": [
+     "No. 1 in India",
+     "Best-selling"
+    ],
+    "country_of_origin": null,
+    "certifications": [],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": null,
+    "source": "marketplace-1",
+    "specs": {},
+    "mrp": 10299,
+    "price": 3409,
+    "seller": null,
+    "return_policy": "7 days",
+    "price_history": [
+     3599,
+     3476,
+     3558,
+     3376,
+     3533,
+     3295
+    ]
+   },
+   {
+    "category": "household",
+    "brand": "Brand8",
+    "model": "Mixer Grinder",
+    "title": "Mixer Grinder",
+    "claims": [
+     "No. 1 in India",
+     "Best-selling"
+    ],
+    "country_of_origin": null,
+    "certifications": [],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": null,
+    "source": "marketplace-2",
+    "specs": {},
+    "mrp": 10299,
+    "price": 3561,
+    "seller": null,
+    "return_policy": "7 days",
+    "price_history": [
+     3528,
+     3255,
+     3424,
+     3593,
+     3204,
+     3304
+    ]
+   }
+  ]
+ },
+ {
+  "id": 35,
+  "name": "LED Bulb 9W",
+  "category": "household",
+  "tier": "mixed",
+  "listings": [
+   {
+    "category": "household",
+    "brand": "Brand9",
+    "model": "LED Bulb 9W",
+    "title": "LED Bulb 9W",
+    "claims": [
+     "No. 1 in India",
+     "Made in India"
+    ],
+    "country_of_origin": null,
+    "certifications": [
+     "ISI mark"
+    ],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": "1 year",
+    "source": "marketplace-1",
+    "specs": {},
+    "mrp": 169,
+    "price": 126,
+    "seller": "Seller A Pvt Ltd",
+    "return_policy": "7 days",
+    "price_history": [
+     133,
+     125,
+     121,
+     122,
+     132,
+     131
+    ]
+   },
+   {
+    "category": "household",
+    "brand": "Brand9",
+    "model": "LED Bulb 9W",
+    "title": "LED Bulb 9W",
+    "claims": [
+     "No. 1 in India",
+     "Made in India"
+    ],
+    "country_of_origin": null,
+    "certifications": [
+     "ISI mark"
+    ],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": "1 year",
+    "source": "marketplace-2",
+    "specs": {},
+    "mrp": 169,
+    "price": 127,
+    "seller": "Retail B LLP",
+    "return_policy": "7 days",
+    "price_history": [
+     121,
+     131,
+     133,
+     121,
+     128,
+     121
+    ]
+   }
+  ]
+ },
+ {
+  "id": 36,
+  "name": "Water Purifier",
+  "category": "household",
+  "tier": "bad",
+  "listings": [
+   {
+    "category": "household",
+    "brand": "Brand1",
+    "model": "Water Purifier",
+    "title": "Water Purifier",
+    "claims": [
+     "Best-selling",
+     "No. 1 in India",
+     "Lab tested"
+    ],
+    "country_of_origin": null,
+    "certifications": [],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": "1 year",
+    "source": "marketplace-1",
+    "specs": {},
+    "mrp": 26399,
+    "price": 12414,
+    "seller": null,
+    "return_policy": null,
+    "price_history": [
+     12019,
+     12659,
+     12846,
+     12224,
+     12655,
+     12986
+    ]
+   },
+   {
+    "category": "household",
+    "brand": "Brand1",
+    "model": "Water Purifier",
+    "title": "Water Purifier",
+    "claims": [
+     "Best-selling",
+     "No. 1 in India",
+     "Lab tested"
+    ],
+    "country_of_origin": null,
+    "certifications": [],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": "1 year",
+    "source": "marketplace-2",
+    "specs": {},
+    "mrp": 26399,
+    "price": 12853,
+    "seller": null,
+    "return_policy": null,
+    "price_history": []
+   }
+  ]
+ },
+ {
+  "id": 37,
+  "name": "Vacuum Cleaner",
+  "category": "household",
+  "tier": "mixed",
+  "listings": [
+   {
+    "category": "household",
+    "brand": "Brand2",
+    "model": "Vacuum Cleaner",
+    "title": "Vacuum Cleaner",
+    "claims": [],
+    "country_of_origin": "India",
+    "certifications": [],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": "1 year",
+    "source": "marketplace-1",
+    "specs": {},
+    "mrp": 11499,
+    "price": 6842,
+    "seller": null,
+    "return_policy": null,
+    "price_history": [
+     7090,
+     6503,
+     6665,
+     7051,
+     6633,
+     6660
+    ]
+   },
+   {
+    "category": "household",
+    "brand": "Brand2",
+    "model": "Vacuum Cleaner",
+    "title": "Vacuum Cleaner",
+    "claims": [],
+    "country_of_origin": "India",
+    "certifications": [],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": "1 year",
+    "source": "marketplace-2",
+    "specs": {},
+    "mrp": 11499,
+    "price": 7067,
+    "seller": null,
+    "return_policy": "7 days",
+    "price_history": []
+   }
+  ]
+ },
+ {
+  "id": 38,
+  "name": "Iron Box",
+  "category": "household",
+  "tier": "good",
+  "listings": [
+   {
+    "category": "household",
+    "brand": "Brand3",
+    "model": "Iron Box",
+    "title": "Iron Box",
+    "claims": [],
+    "country_of_origin": null,
+    "certifications": [
+     "ISI mark"
+    ],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": "1 year",
+    "source": "marketplace-1",
+    "specs": {},
+    "mrp": 1599,
+    "price": 1294,
+    "seller": "Seller A Pvt Ltd",
+    "return_policy": "7 days",
+    "price_history": [
+     1221,
+     1261,
+     1344,
+     1314,
+     1369,
+     1331
+    ]
+   },
+   {
+    "category": "household",
+    "brand": "Brand3",
+    "model": "Iron Box",
+    "title": "Iron Box",
+    "claims": [],
+    "country_of_origin": null,
+    "certifications": [
+     "ISI mark"
+    ],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": "1 year",
+    "source": "marketplace-2",
+    "specs": {},
+    "mrp": 1599,
+    "price": 1335,
+    "seller": "Retail B LLP",
+    "return_policy": "7 days",
+    "price_history": [
+     1283,
+     1320,
+     1301,
+     1256,
+     1327,
+     1328
+    ]
+   }
+  ]
+ },
+ {
+  "id": 39,
+  "name": "Room Heater",
+  "category": "household",
+  "tier": "mixed",
+  "listings": [
+   {
+    "category": "household",
+    "brand": "Brand4",
+    "model": "Room Heater",
+    "title": "Room Heater",
+    "claims": [
+     "No. 1 in India",
+     "Made in India"
+    ],
+    "country_of_origin": "India",
+    "certifications": [
+     "ISI mark"
+    ],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": "1 year",
+    "source": "marketplace-1",
+    "specs": {},
+    "mrp": 4499,
+    "price": 2510,
+    "seller": "Seller A Pvt Ltd",
+    "return_policy": "7 days",
+    "price_history": [
+     2511,
+     2577,
+     2617,
+     2368,
+     2393,
+     2413
+    ]
+   },
+   {
+    "category": "household",
+    "brand": "Brand4",
+    "model": "Room Heater",
+    "title": "Room Heater",
+    "claims": [
+     "No. 1 in India",
+     "Made in India"
+    ],
+    "country_of_origin": "India",
+    "certifications": [
+     "ISI mark"
+    ],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": "1 year",
+    "source": "marketplace-2",
+    "specs": {},
+    "mrp": 4499,
+    "price": 2606,
+    "seller": "Retail B LLP",
+    "return_policy": "7 days",
+    "price_history": []
+   }
+  ]
+ },
+ {
+  "id": 40,
+  "name": "Floor Cleaner",
+  "category": "household",
+  "tier": "good",
+  "listings": [
+   {
+    "category": "household",
+    "brand": "Brand5",
+    "model": "Floor Cleaner",
+    "title": "Floor Cleaner",
+    "claims": [
+     "Made in India"
+    ],
+    "country_of_origin": "India",
+    "certifications": [
+     "ISI mark"
+    ],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": "1 year",
+    "source": "marketplace-1",
+    "specs": {},
+    "mrp": 239,
+    "price": 197,
+    "seller": "Seller A Pvt Ltd",
+    "return_policy": "7 days",
+    "price_history": [
+     192,
+     196,
+     201,
+     201,
+     207,
+     188
+    ]
+   },
+   {
+    "category": "household",
+    "brand": "Brand5",
+    "model": "Floor Cleaner",
+    "title": "Floor Cleaner",
+    "claims": [
+     "Made in India"
+    ],
+    "country_of_origin": "India",
+    "certifications": [
+     "ISI mark"
+    ],
+    "ingredients": [],
+    "expiry_or_shelf_life": null,
+    "warranty": "1 year",
+    "source": "marketplace-2",
+    "specs": {},
+    "mrp": 239,
+    "price": 205,
+    "seller": "Retail B LLP",
+    "return_policy": "7 days",
+    "price_history": []
+   }
+  ]
+ }
+]
